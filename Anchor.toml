@@ -1,0 +1,22 @@
+[toolchain]
+package_manager = "yarn"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+calculator = "s8Ey1q88pvKmSUjU4Z1dRUmJp1HS9jHaZvGnLPhVecx"
+
+[programs.devnet]
+calculator = "s8Ey1q88pvKmSUjU4Z1dRUmJp1HS9jHaZvGnLPhVecx"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
